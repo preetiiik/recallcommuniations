@@ -416,7 +416,7 @@ section{position:relative}
 .foot{background:#030406;color:#fff;padding-top:clamp(70px,9vw,120px);overflow:hidden}
 .foot-cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.1)}
 .foot-cta h2{font-size:clamp(34px,5vw,72px);max-width:12ch}
-.foot-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;padding-block:48px}
+.foot-cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px;padding-block:48px}
 .foot-cols div{display:flex;flex-direction:column;gap:10px;font-size:15px}
 .foot-cols b{font-size:13px;color:var(--mute-d);font-weight:500;margin-bottom:4px}
 .foot-cols a,.foot-cols span{color:#d6d9e4;transition:color .3s;width:fit-content}
@@ -545,3 +545,26 @@ section{position:relative}
   .js .intro{display:none}
   .marquee-track{animation:none}
 }
+
+/* Standalone legal pages */
+.legal-page{min-height:100vh;background:#07080c;color:#f4f4f6;font-family:Inter,sans-serif}
+.legal-header,.legal-footer{display:flex;align-items:center;justify-content:space-between;gap:24px;max-width:1100px;margin:auto;padding:24px}
+.legal-header img{display:block;width:150px;height:auto}
+.legal-header a,.legal-footer a{color:#ddd;text-decoration:none}
+.legal-header a:hover,.legal-footer a:hover,.legal-content a:hover{text-decoration:underline}
+.legal-content{max-width:800px;margin:0 auto;padding:80px 24px 100px;line-height:1.75}
+.legal-content h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;letter-spacing:-.04em;margin:12px 0 20px}
+.legal-content h2{font-size:1.35rem;margin:40px 0 10px}
+.legal-content p{color:#c5c6ce;margin:0 0 16px}
+.legal-content a{color:#9cb6ff}
+.legal-content .legal-eyebrow{color:#91aaff;text-transform:uppercase;font-size:.75rem;letter-spacing:.14em;font-weight:700}
+.legal-content .legal-date{color:#9395a1;font-size:.9rem;margin-bottom:40px}
+.legal-footer{border-top:1px solid #30313a;justify-content:flex-start;flex-wrap:wrap;font-size:.9rem}
+
+.legal-page .legal-content{padding-top:150px}
+
+.foot-contact a{display:flex;align-items:flex-start;gap:10px}
+.foot-contact svg{width:17px;height:17px;flex:0 0 17px;margin-top:3px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.foot-contact a span{overflow-wrap:anywhere}
+
+.foot-hours-time{white-space:nowrap}
